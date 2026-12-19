@@ -1,0 +1,6 @@
+,word_count,word_count,word_count,word_count,char_count,char_count,char_count,char_count
+,min,mean,median,max,min,mean,median,max
+split,,,,,,,,
+Test,3,19.154,17.0,61,14,96.5865,86.0,296
+Train,2,19.1663125,17.0,66,7,96.8458125,86.0,300
+Validation,2,18.866,17.0,61,11,95.3475,85.0,295

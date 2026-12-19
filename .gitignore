@@ -1,0 +1,37 @@
+﻿# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Large GloVe files
+embeddings/
+glove*.txt
+glove*.zip
+*.zip
+
+# Credentials and secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Local databases
+*.sqlite3
+*.db
+
+# Editor and system files
+.vscode/
+.DS_Store
+Thumbs.db
+src/youtube_emotion_app.py
+
+# Dataset and individual text records
+dataset/
+*_predictions.csv
+*_oov_words.csv
+*conflict*.csv
+*leakage.csv
+quarantined_samples.csv

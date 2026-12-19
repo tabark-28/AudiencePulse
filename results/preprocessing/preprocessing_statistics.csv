@@ -1,0 +1,4 @@
+split,original_samples,processed_samples,modified_texts,empty_texts,duplicate_texts,mean_original_length,mean_clean_length,mean_token_count
+train,16000,16000,0,0,31,96.8458125,96.8458125,19.1663125
+validation,2000,2000,0,0,2,95.3475,95.3475,18.866
+test,2000,2000,0,0,0,96.5865,96.5865,19.154

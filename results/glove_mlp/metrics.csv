@@ -1,0 +1,2 @@
+model,best_epoch,trainable_parameters,loss,accuracy,macro_precision,macro_recall,macro_f1,weighted_f1
+Averaged GloVe + MLP,13,8742,1.037635786912331,0.60261569416499,0.5396387598411898,0.5022564740089638,0.514954543256188,0.5978118654361608

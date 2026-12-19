@@ -1,0 +1,7 @@
+streamlit>=1.40
+langdetect
+pandas
+joblib
+scikit-learn
+plotly>=5.20
+reportlab>=4

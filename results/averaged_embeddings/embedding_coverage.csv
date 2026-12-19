@@ -1,0 +1,4 @@
+split,samples,unique_words,matched_unique_words,oov_unique_words,unique_coverage_pct,total_tokens,matched_tokens,token_coverage_pct,no_match_tweets,embedding_dimensions
+train,15923,15188,14281,907,94.02818014221754,305403,304471,99.69482945485146,0,100
+validation,1988,4786,4677,109,97.72252402841622,37515,37405,99.70678395308543,0,100
+test,1986,4767,4652,115,97.58758128802182,38037,37922,99.69766280200857,0,100
