@@ -1,9 +1,9 @@
-streamlit==1.61.1
-pandas==2.3.3
-joblib==1.5.2
+streamlit
+pandas
+joblib
 scikit-learn==1.9.0
-numpy==2.2.6
-scipy==1.18.0
-langdetect==1.0.9
-plotly==6.9.0
-reportlab==5.1.0
+numpy
+scipy
+langdetect
+plotly
+reportlab
